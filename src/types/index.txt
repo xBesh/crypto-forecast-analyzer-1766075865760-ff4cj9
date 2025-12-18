@@ -1,0 +1,6 @@
+src/
+├── components/     # Reusable React components
+├── pages/         # Page components (Dashboard, Settings, Analysis)
+├── types/         # TypeScript type definitions
+├── utils/         # Utility functions (API calls, AI analysis)
+└── styles.css     # Global styles
